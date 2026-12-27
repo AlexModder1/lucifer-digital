@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-28T00:49:00+05:30",
+  "version": 4,
+  "updatedAt": "2026-12-28T00:54:00+05:30",
   "shield": {
     "maxDailySpendInr": 160,
     "blockAllNonSearchPlacements": true,
@@ -11,7 +11,9 @@
     "23395768449": "PAUSE",
     "23403576715": "PAUSE"
   },
-  "budgetOverrides": {},
+  "budgetOverrides": {
+    "24675003998": 200
+  },
   "negativeKeywords": {
     "24675003998": [
       "unban",
