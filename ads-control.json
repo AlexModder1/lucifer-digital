@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-27T23:45:00+05:30",
+  "shield": {
+    "maxDailySpendInr": 160,
+    "minClicksToKeepPlacement": 1,
+    "minCostInrToBlockPlacement": 5
+  },
+  "campaignActions": {
+    "23360958192": "PAUSE",
+    "23395768449": "PAUSE",
+    "23403576715": "PAUSE"
+  },
+  "budgetOverrides": {},
+  "negativeKeywords": {},
+  "excludeChannels": [],
+  "excludeUrls": []
+}
