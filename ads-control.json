@@ -1,10 +1,10 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-27T23:45:00+05:30",
+  "version": 2,
+  "updatedAt": "2026-12-28T00:11:00+05:30",
   "shield": {
     "maxDailySpendInr": 160,
-    "minClicksToKeepPlacement": 1,
-    "minCostInrToBlockPlacement": 5
+    "blockAllNonSearchPlacements": true,
+    "minImpressionsToBlockPlacement": 1
   },
   "campaignActions": {
     "23360958192": "PAUSE",
