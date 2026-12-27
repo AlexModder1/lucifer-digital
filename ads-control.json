@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-28T00:11:00+05:30",
+  "version": 3,
+  "updatedAt": "2026-12-28T00:49:00+05:30",
   "shield": {
     "maxDailySpendInr": 160,
     "blockAllNonSearchPlacements": true,
@@ -12,7 +12,30 @@
     "23403576715": "PAUSE"
   },
   "budgetOverrides": {},
-  "negativeKeywords": {},
+  "negativeKeywords": {
+    "24675003998": [
+      "unban",
+      "ban",
+      "remove",
+      "delete",
+      "kaise hataye",
+      "esports",
+      "tournament",
+      "live",
+      "livestream",
+      "funny",
+      "roast",
+      "meme",
+      "sensitivity",
+      "free uc",
+      "uc generator",
+      "redeem code",
+      "pubg lite",
+      "bgmi lite",
+      "news",
+      "update kab aayega"
+    ]
+  },
   "excludeChannels": [],
   "excludeUrls": []
 }
